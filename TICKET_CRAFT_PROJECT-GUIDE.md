@@ -171,3 +171,5 @@ const reservedEvent = await EventModel.findOneAndUpdate(
 
 **Q: How is the project tested?**
 > "The server has integration tests in `tests/` (`auth.test.ts`, `events.test.ts`, `orders.test.ts`, `health.test.ts`) using Vitest, Supertest, and `mongodb-memory-server`, including a parallel `Promise.all` race test that proves `availableSeats` never goes negative."
+
+## This my project details
